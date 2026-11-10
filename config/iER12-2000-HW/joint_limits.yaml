@@ -1,0 +1,38 @@
+# joint_limits.yaml allows the dynamics properties specified in the URDF to be overwritten or augmented as needed
+
+default_velocity_scaling_factor: 0.1
+default_acceleration_scaling_factor: 0.1
+
+# Specific joint properties can be changed with the keys [max_position, min_position, max_velocity, max_acceleration]
+# Joint limits can be turned off with [has_velocity_limits, has_acceleration_limits]
+joint_limits:
+  joint_1:
+    has_velocity_limits: true
+    max_velocity: 3.57792496659
+    has_acceleration_limits: true
+    max_acceleration: 15.30653754 # 原值: 877 deg/s^2
+  joint_2:
+    has_velocity_limits: true
+    max_velocity: 3.57792496659
+    has_acceleration_limits: true
+    max_acceleration: 6.98131700798 # 原值: 400 deg/s^2
+  joint_3:
+    has_velocity_limits: true
+    max_velocity: 4.10152374219
+    has_acceleration_limits: true
+    max_acceleration: 10.471975512 # 原值: 600 deg/s^2
+  joint_4:
+    has_velocity_limits: true
+    max_velocity: 7.67944870878
+    has_acceleration_limits: true
+    max_acceleration: 67.8234947325 # 原值: 3886 deg/s^2
+  joint_5:
+    has_velocity_limits: true
+    max_velocity: 7.15584993318
+    has_acceleration_limits: true
+    max_acceleration: 30.8923277603 # 原值: 1770 deg/s^2
+  joint_6:
+    has_velocity_limits: true
+    max_velocity: 12.217304764
+    has_acceleration_limits: true
+    max_acceleration: 86.3239848036 # 原值: 4946 deg/s^2
