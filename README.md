@@ -96,3 +96,7 @@ This repository only handles robot descriptions and visualization. It does not p
 ## Licensing
 
 This repository is licensed under [Apache-2.0](./LICENSE).
+
+## Contributing
+
+We welcome bug reports and feature requests via GitHub issues. However, we are unable to accept external pull requests at this time — see [CONTRIBUTING.md](./CONTRIBUTING.md).

@@ -96,3 +96,7 @@ ros2 launch estun_description display.launch.py model:=ER20-1780-A6
 ## 许可
 
 本仓库采用 [Apache-2.0](./LICENSE)。
+
+## 贡献
+
+欢迎通过 GitHub issue 反馈问题或提出功能建议。目前暂不接受外部 pull request，详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
